@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog Profesional - Inicio</title>
+    
+    <!-- Bootstrap 5 CDN (Estilos esenciales) -->
+    <link href="https://jsdelivr.net" rel="stylesheet">
+    <!-- Font Awesome (Para los iconos) -->
+    <link rel="stylesheet" href="https://cloudflare.com">
+    
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+    <!-- Navegación -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand" href="#"><i class="fa-solid fa-code text-primary me-2"></i>Alan Yair Vera Aguilar</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="#">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Artículos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Sobre mí</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Contacto</a></li>
+                </ul>
+                <div class="ms-lg-3 mt-2 mt-lg-0">
+                    <a href="#" class="btn btn-primary btn-sm px-3 rounded-pill">Suscribirse</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Encabezado / Hero -->
+    <header class="hero-section text-center text-md-start">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-7">
+                    <span class="badge bg-warning text-dark mb-3 category-badge fw-bold">Destacado</span>
+                    <h1 class="display-4 fw-bold mb-3">Mi blog personal</h1>
+                    <p class="lead mb-4">Descubre cómo Soy</p>
+                    <div class="d-flex align-items-center justify-content-center justify-content-md-start">
+                        <div>
+                            <span class="d-block fw-bold">Alan Vera</span>
+                            <small class="text-white-50">Junio 10, 2026 • 5 min de lectura</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Contenido Principal -->
+    <main class="container">
+        <div class="row g-4">
+            
+            <!-- Artículo 1 (Ahora dentro de una tarjeta correcta) -->
+            <div class="col-md-6">
+                <article class="card h-100 card-blog">
+                    <div class="card-body p-4">
+                        <span class="badge bg-primary-subtle text-primary mb-2 category-badge">Desarrollo</span>
+                        <h3 class="h5 card-title fw-bold"><a href="#" class="text-dark text-decoration-none">Mi Primer Artículo</a></h3>
+                        <p class="card-text text-muted">Contenido de introducción al desarrollo web y diseño profesional utilizando frameworks modernos como Bootstrap 5.</p>
+                    </div>
+                    <div class="card-footer bg-transparent border-0 px-4 pb-4 d-flex justify-content-between align-items-center">
+                        <small class="text-muted">Mayo 28, 2026</small>
+                        <a href="#" class="btn btn-outline-dark btn-sm rounded-pill">Leer más</a>
+                    </div>
+                </article>
+            </div>
+
+            <!-- Artículo 2 -->
+            <div class="col-md-6">
+                <article class="card h-100 card-blog">
+                    <div class="card-body p-4">
+                        <span class="badge bg-success-subtle text-success mb-2 category-badge">Inicio</span>
+                        <h3 class="h5 card-title fw-bold"><a href="#" class="text-dark text-decoration-none">Introducción</a></h3>
+                        <p class="card-text text-muted">Lorem ipsum dolor sit amet de las tecnologías modernas. Proin gravida nibh vel velit auctor aliquet. Aenean sollicitudin, lorem quis bibendum auctor, nisi elit consequat ipsum, nec sagittis sem nibh id elit.</p>
+                    </div>
+                    <div class="card-footer bg-transparent border-0 px-4 pb-4 d-flex justify-content-between align-items-center">
+                        <small class="text-muted">Mayo 15, 2026</small>
+                        <a href="#" class="btn btn-outline-dark btn-sm rounded-pill">Leer más</a>
+                    </div>
+                </article>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Bootstrap 5 JavaScript (Para menú móvil) -->
+    <script src="https://jsdelivr.net"></script>
+</body>
+</html>
